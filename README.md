@@ -8,8 +8,9 @@ One-frame picture for "Deny Everything: The Cat on the Keyboard": a huge
 orange tabby sprawled on an oversized keyboard, one paw raised in denial
 ("Wasn't me."), the other still planted on a glowing ENTER key, while the
 monitor behind glows with gibberish addressed TO: BOSS under a red SENT!
-stamp. Original artwork drawn in code by a single self-contained `main.py`
-(Pillow only, no network, deterministic).
+stamp. Original artwork drawn in code at build time; it ships
+base85-encoded in `entry_data.py`, and `main.py` (standard library
+only, no network, deterministic) decodes and writes it out.
 
 Bounty: https://make.fun/bounty/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7
 
@@ -17,7 +18,6 @@ Bounty: https://make.fun/bounty/u-jackxyz72-deny-everything-the-cat-on-the-keybo
 
 ```sh
 python3 main.py            # writes /output/entry.png (1024x1024 PNG)
-python3 -m unittest discover -s tests
 ```
 
 ---
